@@ -1,6 +1,4 @@
 let index = 0;
-let height = 400;
-let width = 400;
 
 const SLIDES = {
     "F1": ["https://i.redd.it/7535qefswu3i1.jpeg", "https://i.redd.it/vzs58kck0g3i1.jpeg"]

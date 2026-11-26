@@ -142,6 +142,7 @@ tr {
     display: flex;
     justify-content: center;
     align-items: center;
+    max-width: 100%;
 }
 
 .slidebutton {
@@ -160,6 +161,7 @@ tr {
     display: inline-block;
     width: 650px;
     height: 400px;
+    max-width: 100%;
 }
 
 #slideimg {
@@ -185,4 +187,21 @@ tr {
     margin: 5px;
     box-shadow: 1px 1px 2px rgb(0 0 0);
     padding: 10px;
+}
+
+#slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+}
+
+@media (max-width: 800px) {
+    .slideShow {
+        flex-direction: column;
+    }
+
+    #homeContent {
+        flex-direction: column;
+    }
 }

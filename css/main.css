@@ -1,0 +1,124 @@
+body{
+    background-color:#171717;
+    background-image:url("../assets/SimCAR2026A_R2_WatkinsGlen-8.jpg");
+    background-size:cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a0032;
+    color: white;
+    border: 3px solid black;
+    margin: 5px;
+    width: 800px;
+    padding: 5px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+    border-radius: 5px;
+}
+#articleBody{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#articleDiv{
+    align-items: center;
+}
+#navBar{
+    display: flex;
+    align-items: center;
+    border: 3px solid black;
+    height: 35px;
+    color: white;
+    background-color: #0a0032;
+    border-radius: 0px 0px 5px 5px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+}
+#homeContent{
+    display: flex;
+    justify-content: center;
+}
+#currentStandings{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    height: 100%;
+    background-color: #0a0032;
+    margin-top: 5px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+    border: 2px solid black;
+    border-radius: 5px;
+    text-align: center;
+}
+#currentStandings>h1{
+    color: #00b6d6;
+}
+#currentStandings>div>h2{
+    color: #00b6d6;
+}
+.navItem{
+    margin: 5px;
+}
+.dropdown:hover,.navItem:hover{
+    background-color: #00b6d6;
+    color: black;
+}
+a:visited{
+    color: #00b6d6;
+}
+a{
+    color: #00b6d6;
+}
+table{
+    width: 98%;
+    border: 2px solid black;
+    border-radius: 3px;
+}
+tr{
+    background-color: #14006e;
+}
+/*modified code from w3 https://www.w3schools.com/howto/howto_css_dropdown_navbar.asp
+/* Dropdown button */
+.dropdown .dropbtn {
+  border: none;
+  outline: none;
+  color: white;
+  background-color: inherit;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: inherit;
+  min-width: 160px;
+  z-index: 1;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  float: none;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* Add a grey background color to dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #0a0032;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}

@@ -8,234 +8,217 @@
     <link rel="stylesheet" href="./css/main.css">
     <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png">
 </head>
-<nav id="navBar">
-    <a href="./index.html" class="navItem"><img src="assets/Ascent_A_Black.png" width="35" height="35px"></a>
-    <div class="dropdown">
-        <button class="dropbtn">Current Series</button>
-        <div class="dropdown-content">
-            <a href="#">Link 1</a>
-            <a href="#">Link 2</a>
-            <a href="#">Link 3</a>
-        </div>
-    </div>
-    <div class="dropdown">
-        <button class="dropbtn">Historical Series</button>
-        <div class="dropdown-content">
-            <a href="#">Link 1</a>
-            <a href="#">Link 2</a>
-            <a href="#">Link 3</a>
-        </div>
-    </div>
-</nav>
+<div id="navHolder"></div>
 
 <body>
-    <div id="homeContent">
-        <div id="currentStandings">
-            <h1>Current Standings</h1>
-            <div>
-                <h2>F1</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Rank</th>
-                            <th>Driver</th>
-                            <th>Points</th>
-                        </tr>
-                        <tr>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>Kimi Antonelli</td>
-                            <td>402</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>Max Verstappen</td>
-                            <td>304</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>Lewis Hamilton</td>
-                            <td>267</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>George Russell</td>
-                            <td>264</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>Lando Norris</td>
-                            <td>264</td>
-                        </tr>
-                        <tr>
-                            <td>6</td>
-                            <td>Charles Leclerc</td>
-                            <td>250</td>
-                        </tr>
-                        <tr>
-                            <td>7</td>
-                            <td>Oscar Piastri</td>
-                            <td>167</td>
-                        </tr>
-                        <tr>
-                            <td>8</td>
-                            <td>Isack Hadjar</td>
-                            <td>122</td>
-                        </tr>
-                        <tr>
-                            <td>9</td>
-                            <td>Liam Lawson</td>
-                            <td>89</td>
-                        </tr>
-                        <tr>
-                            <td>10</td>
-                            <td>Pierre Gasly</td>
-                            <td>52</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <tfoot>Last Updated: 11/25/2026</tfoot>
-            </div>
-            <div>
-                <h2>WEC GT3</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Rank</th>
-                            <th>Drivers</th>
-                            <th>Points</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>Edgar</td>
-                            <td>107</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>Catsburg</td>
-                            <td>103</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>Pera,Lietz,Shahin</td>
-                            <td>99</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>Keating</td>
-                            <td>85</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>Mcintosh,Harper,Thompson</td>
-                            <td>78</td>
-                        </tr>
-                        <tr>
-                            <td>6</td>
-                            <td>Eastwood,Dempsey,Yoluç</td>
-                            <td>70</td>
-                        </tr>
-                        <tr>
-                            <td>7</td>
-                            <td>Newell,Adam</td>
-                            <td>69</td>
-                        </tr>
-                        <tr>
-                            <td>8</td>
-                            <td>Rovera,Hériau,Mann</td>
-                            <td>68</td>
-                        </tr>
-                        <tr>
-                            <td>9</td>
-                            <td>Barrichello</td>
-                            <td>66</td>
-                        </tr>
-                        <tr>
-                            <td>10</td>
-                            <td>James,Drudi,Robichon</td>
-                            <td>64</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <tfoot>Last Updated: 11/25/2026</tfoot>
-            </div>
-            <div>
-                <h2>NASCAR</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th colspan="1">Rank</th>
-                            <th>Driver</th>
-                            <th>Points</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>Kyle Larson</td>
-                            <td>2501</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>Christopher Bell</td>
-                            <td>2452</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>Denny Hamlin</td>
-                            <td>2445</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>Ryan Blaney</td>
-                            <td>2407</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>Tyler Reddick</td>
-                            <td>2397</td>
-                        </tr>
-                        <tr>
-                            <td>6</td>
-                            <td>Chase Briscoe</td>
-                            <td>2386</td>
-                        </tr>
-                        <tr>
-                            <td>7</td>
-                            <td>Joey Logano</td>
-                            <td>2386</td>
-                        </tr>
-                        <tr>
-                            <td>8</td>
-                            <td>William Byron</td>
-                            <td>2344</td>
-                        </tr>
-                        <tr>
-                            <td>9</td>
-                            <td>Ty Gibbs</td>
-                            <td>2335</td>
-                        </tr>
-                        <tr>
-                            <td>10</td>
-                            <td>Austin Cindric</td>
-                            <td>2306</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <tfoot>Last Updated: 11/25/2026</tfoot>
-            </div>
+<div id="homeContent">
+    <div id="currentStandings">
+        <h1>Current Standings</h1>
+        <div>
+            <h2>F1</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Driver</th>
+                    <th>Points</th>
+                </tr>
+                <tr>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Kimi Antonelli</td>
+                    <td>402</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Max Verstappen</td>
+                    <td>304</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Lewis Hamilton</td>
+                    <td>267</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>George Russell</td>
+                    <td>264</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Lando Norris</td>
+                    <td>264</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Charles Leclerc</td>
+                    <td>250</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Oscar Piastri</td>
+                    <td>167</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Isack Hadjar</td>
+                    <td>122</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Liam Lawson</td>
+                    <td>89</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Pierre Gasly</td>
+                    <td>52</td>
+                </tr>
+                </tbody>
+            </table>
+            <tfoot>Last Updated: 11/25/2026</tfoot>
         </div>
-        <div id="articleBody">
-            <div id="articleDiv"></div>
+        <div>
+            <h2>WEC GT3</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Drivers</th>
+                    <th>Points</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Edgar</td>
+                    <td>107</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Catsburg</td>
+                    <td>103</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Pera,Lietz,Shahin</td>
+                    <td>99</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Keating</td>
+                    <td>85</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Mcintosh,Harper,Thompson</td>
+                    <td>78</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Eastwood,Dempsey,Yoluç</td>
+                    <td>70</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Newell,Adam</td>
+                    <td>69</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Rovera,Hériau,Mann</td>
+                    <td>68</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Barrichello</td>
+                    <td>66</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>James,Drudi,Robichon</td>
+                    <td>64</td>
+                </tr>
+                </tbody>
+            </table>
+            <tfoot>Last Updated: 11/25/2026</tfoot>
         </div>
-        <div></div>
+        <div>
+            <h2>NASCAR</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th colspan="1">Rank</th>
+                    <th>Driver</th>
+                    <th>Points</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Kyle Larson</td>
+                    <td>2501</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Christopher Bell</td>
+                    <td>2452</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Denny Hamlin</td>
+                    <td>2445</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Ryan Blaney</td>
+                    <td>2407</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Tyler Reddick</td>
+                    <td>2397</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Chase Briscoe</td>
+                    <td>2386</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Joey Logano</td>
+                    <td>2386</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>William Byron</td>
+                    <td>2344</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Ty Gibbs</td>
+                    <td>2335</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Austin Cindric</td>
+                    <td>2306</td>
+                </tr>
+                </tbody>
+            </table>
+            <tfoot>Last Updated: 11/25/2026</tfoot>
+        </div>
     </div>
-    <script src="./js/articles.js"></script>
+    <div id="articleBody">
+        <div id="articleDiv"></div>
+    </div>
+    <div></div>
+</div>
+<script src="./js/articles.js"></script>
+<script src="./js/navload.js"></script>
 </body>
 
 </html>

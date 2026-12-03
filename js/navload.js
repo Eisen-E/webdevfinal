@@ -7,16 +7,15 @@ function main() {
         <button class="dropbtn">Current Series</button>
         <div class="dropdown-content">
             <a href="f1.html">F1</a>
-            <a href="#">Link 2</a>
-            <a href="#">Link 3</a>
+            <a href="nascar.html">NASCAR</a>
+            <a href="indy.html">INDYCAR</a>
         </div>
     </div>
     <div class="dropdown">
         <button class="dropbtn">Historical Series</button>
         <div class="dropdown-content">
-            <a href="#">Link 1</a>
-            <a href="#">Link 2</a>
-            <a href="#">Link 3</a>
+            <a href="#">GT1</a>
+            <a href="#">DTM</a>
         </div>
     </div>
     </nav>`;

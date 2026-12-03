@@ -1,38 +1,26 @@
 [
-    {
-        "title":"template",
-        "imageLink":"link",
-        "shortDesc":"template desc",
-        "externalLink":"www.google.com"
-    },
-    {
-        "title":"Mikey Grammer Nazi?",
-        "imageLink":"assets/mike.png",
-        "shortDesc":"Buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo buffalo. In a world were tat is legle why care!",
-        "externalLink":"https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-    },
-    {
-        "title":"Zane discovered to be communist liberal?",
-        "imageLink":"assets/zane.png",
-        "shortDesc":"Zane has finally come to terms with his inner self and proved he is a communist sympathizer this thanksgiving. McCarthy would be dissapointed, we here are apex racing are sad to lose a friend to the woke mind virus. Read more to see the proof",
-        "externalLink":"https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-    },
-    {
-        "title":"‘So far below my level'",
-        "imageLink":"https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000001/fom-website/2026/Las%20Vegas/VerstappenRussellLasVegas.webp",
-        "shortDesc":"'The thing is, he speaks a lot next to the track, and honestly for me it doesn’t really bother me because he’s so far below my level that it doesn’t really make any sense for me anyway to try and challenge that, so it doesn’t bother me'-Max Verstappen",
-        "externalLink":"https://www.formula1.com/en/latest/article/so-far-below-my-level-verstappen-responds-to-russell-comments-in-las-vegas-as-rivalry-reignites.4li166pkqaJAmwAXx5CZnr"
-    },
-    {
-        "title":"Youngest Formula One World Champ!",
-        "imageLink":"https://lh3.googleusercontent.com/pw/AP1GczOO6rCH10jRJV3zjqKsvE9W-3rvcoYSHBSLxhxIcwCFHT_vJx0qYz9eRvUSPe11bCnowLzBALLyJ3ekwaZsi1_PIeYFznoriEUZwWow29K0boPoWdfd9QAP8N8pnK9HjEWIkgOpW1tCV_LDxz-esyePKw=w1347-h903-s-no-gm?authuser=0",
-        "shortDesc":"In a record breaking year F1 crowns a new victor Andrea Kimi Antonelli! With still 4 races left in the season he managed to become F1's youngest champion!",
-        "externalLink":"https://www.formula1.com/en/latest/article/in-numbers-the-records-antonelli-has-broken-on-his-way-to-his-maiden-f1-title.2FB9yQ5qD7XzQ418HNlrfN"
-    },
-    {
-        "title":"Lewis Hamilton Back On Pole In Mexico!",
-        "imageLink":"https://lh3.googleusercontent.com/pw/AP1GczPsTrGAmqbTTIuV9Lr-gM2DLWwfPk1dRSUZAohm10bX_nyI61u5XS5xqWmejsw_rZNr6rRTK7i-9PaKO9lkrDsVWFtpyZLwGmZq2N_kJ4xptPaPw-O5aJjrR0GzVGq9M-gG7P0hELgcvOfM0HOdYCP5Lw=w1080-h720-s-no-gm?authuser=0",
-        "shortDesc":"Lewis gets his maiden pole in Mexico! With his previous teamate and current teamate right beind him on the grid. I am sure nothing will go wrong!",
-        "externalLink":"https://www.formula1.com/en/latest/article/wow-hamilton-reacts-to-special-maiden-pole-with-ferrari-at-mexico-city-gp.1S7nqyX2uIPgZomeRkneq4"
-    }
+  {
+    "title": "template",
+    "imageLink": "link",
+    "shortDesc": "template desc",
+    "externalLink": "www.google.com"
+  },
+  {
+    "title": "‘So far below my level'",
+    "imageLink": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000001/fom-website/2026/Las%20Vegas/VerstappenRussellLasVegas.webp",
+    "shortDesc": "'The thing is, he speaks a lot next to the track, and honestly for me it doesn’t really bother me because he’s so far below my level that it doesn’t really make any sense for me anyway to try and challenge that, so it doesn’t bother me'-Max Verstappen",
+    "externalLink": "https://www.formula1.com/en/latest/article/so-far-below-my-level-verstappen-responds-to-russell-comments-in-las-vegas-as-rivalry-reignites.4li166pkqaJAmwAXx5CZnr"
+  },
+  {
+    "title": "Youngest Formula One World Champ!",
+    "imageLink": "https://lh3.googleusercontent.com/pw/AP1GczOO6rCH10jRJV3zjqKsvE9W-3rvcoYSHBSLxhxIcwCFHT_vJx0qYz9eRvUSPe11bCnowLzBALLyJ3ekwaZsi1_PIeYFznoriEUZwWow29K0boPoWdfd9QAP8N8pnK9HjEWIkgOpW1tCV_LDxz-esyePKw=w1347-h903-s-no-gm?authuser=0",
+    "shortDesc": "In a record breaking year F1 crowns a new victor Andrea Kimi Antonelli! With still 4 races left in the season he managed to become F1's youngest champion!",
+    "externalLink": "https://www.formula1.com/en/latest/article/in-numbers-the-records-antonelli-has-broken-on-his-way-to-his-maiden-f1-title.2FB9yQ5qD7XzQ418HNlrfN"
+  },
+  {
+    "title": "Lewis Hamilton Back On Pole In Mexico!",
+    "imageLink": "https://lh3.googleusercontent.com/pw/AP1GczPsTrGAmqbTTIuV9Lr-gM2DLWwfPk1dRSUZAohm10bX_nyI61u5XS5xqWmejsw_rZNr6rRTK7i-9PaKO9lkrDsVWFtpyZLwGmZq2N_kJ4xptPaPw-O5aJjrR0GzVGq9M-gG7P0hELgcvOfM0HOdYCP5Lw=w1080-h720-s-no-gm?authuser=0",
+    "shortDesc": "Lewis gets his maiden pole in Mexico! With his previous teamate and current teamate right beind him on the grid. I am sure nothing will go wrong!",
+    "externalLink": "https://www.formula1.com/en/latest/article/wow-hamilton-reacts-to-special-maiden-pole-with-ferrari-at-mexico-city-gp.1S7nqyX2uIPgZomeRkneq4"
+  }
 ]

@@ -14,8 +14,8 @@ function main() {
     <div class="dropdown">
         <button class="dropbtn">Historical Series</button>
         <div class="dropdown-content">
-            <a href="#">GT1</a>
-            <a href="#">DTM</a>
+            <a href="gt1.html">GT1</a>
+            <a href="dtm.html">DTM</a>
         </div>
     </div>
     </nav>`;

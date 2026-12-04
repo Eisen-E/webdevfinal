@@ -30,6 +30,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    max-width: 75%;
 }
 
 #articleDiv {
@@ -171,7 +172,6 @@ tr {
 #slide {
     display: inline-block;
     aspect-ratio: 16 / 9;
-    max-width: 100%;
 }
 
 #slideimg {
@@ -200,7 +200,16 @@ tr {
     box-shadow: 1px 1px 2px rgb(0 0 0);
     padding: 10px;
 }
-
+.seriesContent>p{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.seriesContent>h2{
+    margin: 5px;
+}
+hr{
+    width: 80%;
+}
 #slide {
     display: flex;
     justify-content: center;
@@ -215,5 +224,18 @@ tr {
 
     #homeContent {
         flex-direction: column;
+    }
+
+    #articleBody {
+    max-width: 100%;
+    }
+    #article{
+        max-width: 5px;
+    }
+    #articleDiv {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: stretch;
     }
 }

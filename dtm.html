@@ -1,54 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ascent Racing</title>
-    <link rel="stylesheet" href="./css/main.css">
-    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png">
-</head>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png" />
+  </head>
 
-<div id="navHolder"></div>
+  <div id="navHolder"></div>
 
-<body>
-<div class="seriesContainer">
-    <div class="seriesContent">
-        <h1>DTM</h1>
-        <hr>
+  <body>
+    <div class="seriesContainer">
+      <div class="seriesContent">
+        <h1>Deutsche Tourenwagen-Meisterschaft</h1>
+        <h2>DTM</h2>
+        <hr />
         <p>
-            placeholder
+          The DTM is one of the most iconic touring car racing championships in
+          the world, originating in Germany in 1984. Known for its intense
+          wheel-to-wheel battles, high-performance cars and fierce manufacturer
+          rivalries, the series has featured some of motorsport's biggest names
+          and brands, including Mercedes-Benz, BMW, Audi and Porsche. Originally
+          built around modified production-based touring cars, DTM has evolved
+          over the decades while maintaining its reputation for close,
+          competitive racing and thrilling on-track action.
         </p>
         <div class="slideShow">
-            <button class="slidebutton" id="slideback">
-                <img src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
-            </button>
-            <div id="slide"></div>
-            <button class="slidebutton" id="slideforward">
-                <img src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
-            </button>
+          <button class="slidebutton" id="slideback">
+            <img
+              src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
+          <div id="slide"></div>
+          <button class="slidebutton" id="slideforward">
+            <img
+              src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
         </div>
-        <h2>How it works</h2>
-        <hr>
+        <h2>The History of DTM</h2>
+        <hr />
         <p>
-            Placeholder
+          DTM was a German touring car racing championship that began in 1984.
+          It quickly developed into one of Europe's most prominent motorsport
+          series, attracting major manufacturers such as Mercedes-Benz, BMW,
+          Audi, Opel and Alfa Romeo. The championship became particularly famous
+          during the late 1980s and early 1990s, when manufacturers competed
+          with heavily modified versions of their production road cars. These
+          cars retained the appearance of familiar road-going models but
+          featured extensive engineering modifications to improve performance,
+          handling and aerodynamics.
         </p>
-        <h2>The Championship</h2>
-        <hr>
         <p>
-            placeHolder
+          During its original era, DTM was primarily a sprint-racing
+          championship, with drivers competing in relatively short races at
+          circuits across Germany and Europe. Unlike endurance racing, there
+          were no driver changes, and each driver raced individually to the
+          finish. Cars competed in the same overall field, with manufacturers
+          and teams fighting for race victories and championship points.
         </p>
+        <p>
+          The original championship evolved significantly over time,
+          particularly with the introduction of Class 1 regulations in 1993.
+          These rules allowed manufacturers to develop highly advanced racing
+          cars with sophisticated aerodynamics, four-wheel drive and powerful
+          engines. Although the cars looked similar to their road-going
+          counterparts, they were effectively purpose-built racing machines. The
+          increased costs and technical complexity eventually contributed to the
+          championship's first major era coming to an end after the 1996 season.
+        </p>
+        <h2>Why it Failed</h2>
+        <hr />
+        <p>
+          The original DTM came to an end after the 1996 season, largely because
+          of escalating costs, increasingly complicated technical regulations
+          and disagreements between manufacturers and organisers. What began as
+          a championship featuring modified production-based touring cars
+          gradually developed into an extremely expensive technological
+          competition.
+        </p>
+        <p>
+          One of the biggest turning points came in 1993 with the introduction
+          of Class 1 regulations. These rules allowed manufacturers to develop
+          highly sophisticated racing cars featuring advanced aerodynamics,
+          powerful engines and four-wheel-drive systems. Although the cars still
+          resembled road-going models, they were effectively purpose-built
+          prototypes wearing production-car bodywork. This made the championship
+          technologically impressive but significantly increased the financial
+          investment required to compete.
+        </p>
+        <p>
+          Despite its disappearance DTM is making a comeback today with the use
+          of GT3 cars which some believe to not be the real spirit of DTM
+        </p>
+      </div>
     </div>
-</div>
-</body>
-<script src="./js/slideshow.js"></script>
-<script src="./js/navload.js"></script>
-<script>
-    slideInit(SLIDES.F1);
+  </body>
+  <script src="./js/slideshow.js"></script>
+  <script src="./js/navload.js"></script>
+  <script>
+    slideInit(SLIDES.DTM);
     document.getElementById("slideback").addEventListener("click", function () {
-        backSlide(SLIDES.F1);
-    })
-    document.getElementById("slideforward").addEventListener("click", function () {
-        forwardSlide(SLIDES.F1);
-    })
-</script>
+      backSlide(SLIDES.DTM);
+    });
+    document
+      .getElementById("slideforward")
+      .addEventListener("click", function () {
+        forwardSlide(SLIDES.DTM);
+      });
+  </script>
 </html>

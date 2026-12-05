@@ -1,84 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ascent Racing</title>
-    <link rel="stylesheet" href="./css/main.css">
-    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png">
-</head>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png" />
+  </head>
 
-<div id="navHolder"></div>
+  <div id="navHolder"></div>
 
-<body>
-<div class="seriesContainer">
-    <div class="seriesContent">
+  <body>
+    <div class="seriesContainer">
+      <div class="seriesContent">
         <h1>Formula One</h1>
-        <hr>
+        <hr />
         <p>
-            F1 is the worlds pinnacle of motorsports and might be the world's most well known motorsport. The modern
-            sport as
-            we know it has been running since 1946,but it can trace it roots back to the 1920s. Since the 20s the sport
-            has been pushing not only its drivers but technology to its edge.
+          F1 is the world's pinnacle of motorsports and might be the world's
+          most well known motorsport. The modern sport as we know it has been
+          running since 1946,but it can trace its roots back to the 1920s. Since
+          the 1920s the sport has been pushing not only its drivers but
+          technology to its Edge.
         </p>
         <div class="slideShow">
-            <button class="slidebutton" id="slideback">
-                <img src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
-            </button>
-            <div id="slide"></div>
-            <button class="slidebutton" id="slideforward">
-                <img src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
-            </button>
+          <button class="slidebutton" id="slideback">
+            <img
+              src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
+          <div id="slide"></div>
+          <button class="slidebutton" id="slideforward">
+            <img
+              src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
         </div>
         <h2>How it works</h2>
-        <hr>
-        <p>Each year from March to November 11 teams with 2 drivers race against each other in a series of events. Each
-            race weekend the teams take both their cars and equipment to a new track somewhere around the globe. The
-            series
-            of events usually starts around the Friday (local track time) with one day of two practice sessions for
-            teams
-            to test their car around the track. This allows for two things the driver gets an opportunity to practice
-            the track
-            and teams can change the car setups and test any improvements they brought to the track. The next day
-            consist of two
-            events one more practice and qualifying. Qualifying is the race before the race all drivers take place in
-            three rounds. Each round drivers have
-            a set amount of time to set fast laps around the track. In the first round the 6 slowest drivers are
-            eliminated cementing their starting position
-            for Sundays race based on their fastest times. The next round the slowest 6 in that session are eliminated
-            until the final round the sets the top 10 positions.
-            Finally on Sunday all 12 teams race around the track for a set amount of laps to win points in the
-            championship.
+        <hr />
+        <p>
+          Each year from March to November 11 teams with 2 drivers race against
+          each other in a series of events. Each race weekend the teams take
+          both their cars and equipment to a new track somewhere around the
+          globe. The series of events usually starts around the Friday (local
+          track time) with one day of two practice sessions for teams to test
+          their car around the track. This allows for two things the driver gets
+          an opportunity to practice the track and teams can change the car
+          setups and test any improvements they brought to the track. The next
+          The day consists of two events, one more practice and qualifying.
+          Qualifying is the race before the race all drivers take place in three
+          rounds. Each round drivers have a set amount of time to set fast laps
+          around the track. In the first round the 6 slowest drivers are
+          eliminated cementing their starting position for Sunday's race based
+          on their fastest times. The next round the slowest 6 in that session
+          are eliminated until the final round sets the top 10 positions.
+          Finally on Sunday all 12 teams race around the track for a set amount
+          of laps to win points in the championship.
         </p>
         <h2>The Championship</h2>
-        <hr>
+        <hr />
         <p>
-            Each weekend the goal for every team and driver is to score points towards the championship. Well
-            championships
-            in F1 there are actually two races going on during each race that between the drivers and the
-            constructors(teams).
-            Unlike most series F1 teams are actually building and developing their car during around a set of rules(the
-            regulations).
-            This is where the name Formula One actually comes from as the development of the cars is based around a
-            formula (the regulations).
-            Often F1 is looked at as large science fair and the two championships reflects this. The drivers
-            championship is based around
-            individual drivers performance and the constructors is based around the points scored by both drivers. This
-            both celebrates the incredible athleticism of the drivers and
-            the engineering of the teams.
+          Each weekend the goal for every team and driver is to score points
+          towards the championship. Well championships in F1 there are actually
+          two races going on during each race that between the drivers and the
+          constructors(teams). Unlike most series F1 teams are actually building
+          and developing their car during around a set of rules(the
+          regulations).
         </p>
+        <p>
+          This is where the name Formula One actually comes from as the
+          development of the cars is based around a formula (the regulations).
+          Often F1 is looked at as large science fair and the two championships
+          reflect this. The drivers championship is based around individual
+          drivers performance and the constructors is based around the points
+          scored by both drivers. This both celebrates the incredible
+          athleticism of the drivers and the engineering of the teams.
+        </p>
+      </div>
+      <div id="currentStandings">
+        <h1 class="standings">Current Standings</h1>
+        <div class="standings">
+          <h2>F1</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Driver</th>
+                <th>Points</th>
+              </tr>
+              <tr></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Kimi Antonelli</td>
+                <td>402</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Max Verstappen</td>
+                <td>304</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Lewis Hamilton</td>
+                <td>267</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>George Russell</td>
+                <td>264</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Lando Norris</td>
+                <td>264</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Charles Leclerc</td>
+                <td>250</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Oscar Piastri</td>
+                <td>167</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Isack Hadjar</td>
+                <td>122</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Liam Lawson</td>
+                <td>89</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>Pierre Gasly</td>
+                <td>52</td>
+              </tr>
+            </tbody>
+          </table>
+          <tfoot>
+            Last Updated: 11/25/2026
+          </tfoot>
+        </div>
+      </div>
     </div>
-</div>
-</body>
-<script src="./js/slideshow.js"></script>
-<script src="./js/navload.js"></script>
-<script>
+  </body>
+  <script src="./js/slideshow.js"></script>
+  <script src="./js/navload.js"></script>
+  <script>
     slideInit(SLIDES.F1);
     document.getElementById("slideback").addEventListener("click", function () {
-        backSlide(SLIDES.F1);
-    })
-    document.getElementById("slideforward").addEventListener("click", function () {
+      backSlide(SLIDES.F1);
+    });
+    document
+      .getElementById("slideforward")
+      .addEventListener("click", function () {
         forwardSlide(SLIDES.F1);
-    })
-</script>
+      });
+  </script>
 </html>

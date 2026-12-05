@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ascent Racing</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png" />
+  </head>
+
+  <div id="navHolder"></div>
+
+  <body>
+    <div class="seriesContainer">
+      <div class="seriesContent">
+        <h1>World Endurance Championship</h1>
+        <h2>WEC</h2>
+        <hr />
+        <p>
+          The FIA World Endurance Championship (WEC) is an international
+          motorsport series that brings together the world’s leading
+          manufacturers, teams, and drivers to compete in some of the most
+          demanding endurance races on the planet. These races might be one of
+          the most interesting to watch as it is the most popular multiclass
+          racing series. With it being known for hosting the legendary 24 Hours
+          of Le Mans.
+        </p>
+        <div class="slideShow">
+          <button class="slidebutton" id="slideback">
+            <img
+              src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
+          <div id="slide"></div>
+          <button class="slidebutton" id="slideforward">
+            <img
+              src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
+        </div>
+        <h2>How it works</h2>
+        <hr />
+        <p>
+          The WEC is a global sports car racing series where teams compete in a
+          calendar of endurance races held at famous circuits around the world.
+          Unlike traditional motorsport events, which focus on short, high-speed
+          races, endurance racing tests the limits of both drivers and machines
+          over several hours. Races typically last 6 hours, with some longer
+          events, including the legendary 24 Hours of Le Mans. Each team shares
+          a car between multiple drivers who take turns behind the wheel
+          throughout the race, requiring careful coordination, communication,
+          and strategy.
+        </p>
+        <p>
+          The championship features different categories of cars competing on
+          the track at the same time, including Hypercar and LMGT3. Each
+          category has its own competition, allowing different manufacturers and
+          teams to battle for class victories and championship points. Success
+          depends on much more than outright speed: teams must manage fuel,
+          tires, pit stops, driver changes, and mechanical reliability while
+          adapting to changing track conditions.
+        </p>
+        <h2>The Championship</h2>
+        <hr />
+        <p>
+          In WEC, teams and drivers earn championship points based on their
+          finishing position in each race. The higher a car finishes within its
+          class, the more points it earns. Hypercar and LMGT3 have separate
+          classifications, meaning cars compete for points against others in
+          their own category rather than against every car on the track. The
+          points system rewards consistency throughout the season, not just
+          winning individual races. Every race contributes to the championship
+          standings, so a team that regularly finishes near the front can
+          challenge for the title even without winning every event. There is
+          also one bonus point for pole position in each class, awarded to the
+          crew that qualifies fastest in Hyperpole.
+        </p>
+        <p>
+          At the end of the season, all the points earned throughout the
+          championship are added together. The drivers and manufacturers with
+          the highest totals in their respective championships are crowned
+          champions. For example, if a car wins a six-hour race, its crew earns
+          25 points. If it finishes second at the next six-hour event, it earns
+          another 18 points, bringing its season total to 43 points. This means
+          that consistency, reliability and strong race results are essential. A
+          single victory is valuable, but performing well across the entire
+          season is what ultimately wins the championship.
+        </p>
+      </div>
+      <div id="currentStandings">
+        <h1 class="standings">Current Standings</h1>
+        <div class="standings">
+          <h2>WEC GT3</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Drivers</th>
+                <th>Points</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Edgar</td>
+                <td>107</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Catsburg</td>
+                <td>103</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Pera,Lietz,Shahin</td>
+                <td>99</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Keating</td>
+                <td>85</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Mcintosh,Harper,Thompson</td>
+                <td>78</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Eastwood,Dempsey,Yoluç</td>
+                <td>70</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Newell,Adam</td>
+                <td>69</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Rovera,Hériau,Mann</td>
+                <td>68</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Barrichello</td>
+                <td>66</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>James,Drudi,Robichon</td>
+                <td>64</td>
+              </tr>
+            </tbody>
+          </table>
+          <tfoot>
+            Last Updated: 11/25/2026
+          </tfoot>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./js/slideshow.js"></script>
+  <script src="./js/navload.js"></script>
+  <script>
+    slideInit(SLIDES.WEC);
+    document.getElementById("slideback").addEventListener("click", function () {
+      backSlide(SLIDES.WEC);
+    });
+    document
+      .getElementById("slideforward")
+      .addEventListener("click", function () {
+        forwardSlide(SLIDES.WEC);
+      });
+  </script>
+</html>

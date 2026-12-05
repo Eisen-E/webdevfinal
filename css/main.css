@@ -1,241 +1,261 @@
 body {
-    background-color: #171717;
-    background-image: url("../assets/SimCAR2026A_R2_WatkinsGlen-8.jpg");
-    background-size: cover;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
+  background-color: #171717;
+  background-image: url("../assets/SimCAR2026A_R2_WatkinsGlen-8.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 
 .article {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-color: #0a0032;
-    color: white;
-    border: 3px solid black;
-    margin: 5px;
-    padding: 5px;
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
-    border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #0a0032;
+  color: white;
+  border: 3px solid black;
+  margin: 5px;
+  padding: 5px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+  border-radius: 5px;
 }
 
 .article > img {
-    border-radius: 8px;
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
-    border: 3px solid black;
+  border-radius: 8px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+  border: 3px solid black;
 }
 
 #articleBody {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    max-width: 75%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 75%;
 }
 
 #articleDiv {
-    align-items: center;
+  align-items: center;
 }
 
 #navBar {
-    display: flex;
-    align-items: center;
-    border: 3px solid black;
-    height: 35px;
-    color: white;
-    background-color: #0a0032;
-    border-radius: 0px 0px 5px 5px;
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+  display: flex;
+  align-items: center;
+  border: 3px solid black;
+  height: 35px;
+  color: white;
+  background-color: #0a0032;
+  border-radius: 0px 0px 5px 5px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
 }
 
 #homeContent {
-    display: flex;
-    justify-content: center;
+  display: flex;
+  justify-content: center;
 }
 
 #currentStandings {
-    display: flex;
-    flex-direction: column;
-    color: white;
-    height: 100%;
-    margin-top: 5px;
-    text-align: center;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  height: 100%;
+  margin-top: 5px;
+  text-align: center;
 }
 
 .standings {
-    background-color: #0a0032;
-    margin: 5px;
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
-    border: 2px solid black;
-    border-radius: 8px;
+  background-color: #0a0032;
+  margin: 5px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+  border: 2px solid black;
+  border-radius: 8px;
 }
 
 #currentStandings > h1 {
-    color: #00b6d6;
+  color: #00b6d6;
 }
 
 #currentStandings > div > h2 {
-    color: #00b6d6;
+  color: #00b6d6;
 }
 
 .navItem {
-    margin: 5px;
+  margin: 5px;
 }
 
-.dropdown:hover, .navItem:hover {
-    background-color: #00b6d6;
-    color: black;
+.dropdown:hover,
+.navItem:hover {
+  background-color: #00b6d6;
+  color: black;
 }
 
 a:visited {
-    color: #00b6d6;
+  color: #00b6d6;
 }
 
 a {
-    color: #00b6d6;
+  color: #00b6d6;
 }
 
 table {
-    width: 98%;
-    border: 2px solid black;
-    border-radius: 3px;
+  width: 98%;
+  border: 2px solid black;
+  border-radius: 3px;
 }
 
 tr {
-    background-color: #3F2D88;
+  background-color: #3f2d88;
 }
 
 /*modified code from w3 https://www.w3schools.com/howto/howto_css_dropdown_navbar.asp
 /* Dropdown button */
 .dropdown .dropbtn {
-    border: none;
-    outline: none;
-    color: white;
-    background-color: inherit;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: inherit;
 }
 
 /* Dropdown content (hidden by default) */
 .dropdown-content {
-    display: none;
-    position: absolute;
-    background-color: inherit;
-    min-width: 160px;
-    z-index: 1;
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
+  display: none;
+  position: absolute;
+  background-color: inherit;
+  min-width: 160px;
+  z-index: 1;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.568);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
 }
 
 /* Links inside the dropdown */
 .dropdown-content a {
-    float: none;
-    color: white;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-    text-align: left;
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
+  float: none;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
 }
 
 /* Add a grey background color to dropdown links on hover */
 .dropdown-content a:hover {
-    background-color: #0a0032;
+  background-color: #0a0032;
 }
 
 /* Show the dropdown menu on hover */
 .dropdown:hover .dropdown-content {
-    display: block;
+  display: block;
 }
 
 .slideShow {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    max-width: 100%;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
 }
 
 .slidebutton {
-    border: none;
-    outline: none;
-    background-color: transparent;
-    display: inline-block;
-    aspect-ratio: 1/1;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  display: inline-block;
+  aspect-ratio: 1/1;
+  position: unset;
 }
 
 .slidebutton:hover {
-    box-shadow: 1px 1px 2px rgb(0 0 0);
-    background-color: rgb(255 255 255 / 0.22);
-    border-radius: 100%;
+  box-shadow: 1px 1px 2px rgb(0 0 0);
+  background-color: rgb(255 255 255 / 0.22);
+  border-radius: 100%;
 }
 
 #slide {
-    display: inline-block;
-    aspect-ratio: 16 / 9;
+  display: inline-block;
+  aspect-ratio: 16 / 9;
+  max-height: 500px;
+  min-height: 500px;
 }
 
 #slideimg {
-    max-width: 100%;
-    max-height: 100%;
-    box-shadow: 1px 1px 2px rgb(0 0 0);
-    object-fit: contain;
-    border-radius: 5px;
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: 1px 1px 2px rgb(0 0 0);
+  object-fit: contain;
+  border-radius: 5px;
 }
 
 .seriesContainer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .seriesContent {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    width: 66%;
-    background-color: rgb(10 0 50);
-    margin: 5px;
-    box-shadow: 1px 1px 2px rgb(0 0 0);
-    padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  width: 66%;
+  background-color: rgb(10 0 50);
+  margin: 5px;
+  box-shadow: 1px 1px 2px rgb(0 0 0);
+  padding: 10px;
 }
-.seriesContent>p{
-    padding-left: 25px;
-    padding-right: 25px;
+.seriesContent > p {
+  padding-left: 25px;
+  padding-right: 25px;
 }
-.seriesContent>h2{
-    margin: 5px;
+.seriesContent > h2 {
+  margin: 5px;
 }
-hr{
-    width: 80%;
+hr {
+  width: 80%;
 }
 #slide {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+}
+.seriesContainer > #currentStandings {
+  width: 66%;
+  background-color: #0a0032;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 10px;
+  box-shadow: 1px 1px 2px rgb(0 0 0);
+}
+.seriesContainer > #currentStandings > .standings {
+  background-color: #110055;
 }
 
-@media (max-width: 800px) {
-    .slideShow {
-        flex-direction: column;
-    }
+@media (max-width: 1500px) {
+  .slideShow {
+    flex-direction: column;
+  }
 
-    #homeContent {
-        flex-direction: column;
-    }
+  #homeContent {
+    flex-direction: column;
+  }
 
-    #articleBody {
+  #articleBody {
     max-width: 100%;
-    }
-    #article{
-        max-width: 5px;
-    }
-    #articleDiv {
+  }
+  #article {
+    max-width: 5px;
+  }
+  #articleDiv {
     max-width: 100%;
     display: grid;
     grid-template-columns: auto auto;
     align-items: stretch;
-    }
+  }
+  #slide{
+    min-height: auto;
+  }
 }

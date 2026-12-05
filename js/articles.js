@@ -1,23 +1,21 @@
 function main() {
-    let articleDiv = document.getElementById("articleDiv");
-    loadJSON(articleDiv);
-    articleDiv.innerHTML
+  let articleDiv = document.getElementById("articleDiv");
+  loadJSON(articleDiv);
 }
 
 async function loadJSON(div) {
-    const response = await fetch(".\\assets\\json\\articles.json");
-    const articles = await response.json();
-    for (i = 0; i < articles.length; i++) {
-        if (i > 0) {
-            let input =
-                `<div class="article">
+  const response = await fetch(".\\assets\\json\\articles.json");
+  const articles = await response.json();
+  for (i = 0; i < articles.length; i++) {
+    if (i > 0) {
+      let input = `<div class="article">
         <h2>${articles[i].title}</h2>
         <img src="${articles[i].imageLink}"width="100%">
         <p>${articles[i].shortDesc} <a href="${articles[i].externalLink}">Read More</a></p>
         </div>`;
-            div.innerHTML += input;
-        }
+      div.innerHTML += input;
     }
+  }
 }
 
-main()
+main();

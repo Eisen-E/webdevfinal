@@ -1,57 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ascent Racing</title>
-    <link rel="stylesheet" href="./css/main.css">
-    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png">
-</head>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" type="image/x-icon" href="/assets/Ascent_A_Black.png" />
+  </head>
 
-<div id="navHolder"></div>
+  <div id="navHolder"></div>
 
-<body>
-<div class="seriesContainer">
-    <div class="seriesContent">
+  <body>
+    <div class="seriesContainer">
+      <div class="seriesContent">
         <h1>NASCAR</h1>
-        <hr>
+        <hr />
         <p>
-            NASCAR (the National Association for Stock Car Auto Racing) is the most well known auto racing organization in the United States, 
-            known primarily for its high-speed oval stock car races. the sport grew out of Southern bootlegging culture, 
-            where drivers modified everyday passenger cars to outrun law enforcement.
+          NASCAR (the National Association for Stock Car Auto Racing) is the
+          most well known auto racing organization in the United States, known
+          primarily for its high-speed oval stock car races. the sport grew out
+          of Southern bootlegging culture, where drivers modified everyday
+          passenger cars to outrun law enforcement.
         </p>
         <div class="slideShow">
-            <button class="slidebutton" id="slideback">
-                <img src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
-            </button>
-            <div id="slide"></div>
-            <button class="slidebutton" id="slideforward">
-                <img src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
-            </button>
+          <button class="slidebutton" id="slideback">
+            <img
+              src="assets/chevron_left_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
+          <div id="slide"></div>
+          <button class="slidebutton" id="slideforward">
+            <img
+              src="assets/chevron_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </button>
         </div>
         <h2>How it works</h2>
-        <hr>
+        <hr />
         <p>
-            Each race weekend teams a drivers travel to a new track in the United States (one race in Mexico). Unlike other series NASCAR tracks are split into two distinct catagories 
-            road courses and oval tracks with sereies mostly consisting of oval tracks.
+          Each race weekend teams and drivers travel to a new track in the
+          United States (one race in Mexico). Unlike other series NASCAR tracks
+          are split into two distinct categories: road courses and oval tracks
+          with series mostly consisting of oval tracks. Oval tracks are what you
+          probably imagine when you think of NASCAR high speed round tracks. As
+          a spectator one might think these oval tracks are boring and
+          repetitive for the driver but each track offers different challenges
+          from bank angle,track wear, and much more. The road tracks are similar
+          to other series but often don't take place on permanent tracks and
+          take to the streets for the most part. These tracks are often simpler
+          than most other series that focus on road racing.
         </p>
         <h2>The Championship</h2>
-        <hr>
+        <hr />
         <p>
-            placeHolder
+          The NASCAR championship is often changing in past years; it was more
+          inline with other series in the industry. But with its decline in
+          viewership and attendance the last couple of most recent years has
+          seen a big shift to copying a format similar to some regular sports
+          with the introduction of the playoffs and the chase. Most fans often
+          find this overly complicated and hard to explain so I would recommend
+          reading the official Nascar explanation
+          <a
+            href="https://www.nascar.com/news-media/2026/01/12/nascar-returns-to-chase-championship-format-for-2026/"
+            >here</a
+          >.
         </p>
+      </div>
+      <div id="currentStandings">
+        <h1 class="standings">Current Standings</h1>
+        <div class="standings">
+          <h2>NASCAR</h2>
+          <table>
+            <thead>
+              <tr>
+                <th colspan="1">Rank</th>
+                <th>Driver</th>
+                <th>Points</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Kyle Larson</td>
+                <td>2501</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Christopher Bell</td>
+                <td>2452</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Denny Hamlin</td>
+                <td>2445</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Ryan Blaney</td>
+                <td>2407</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Tyler Reddick</td>
+                <td>2397</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Chase Briscoe</td>
+                <td>2386</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Joey Logano</td>
+                <td>2386</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>William Byron</td>
+                <td>2344</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Ty Gibbs</td>
+                <td>2335</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>Austin Cindric</td>
+                <td>2306</td>
+              </tr>
+            </tbody>
+          </table>
+          <tfoot>
+            Last Updated: 11/25/2026
+          </tfoot>
+        </div>
+      </div>
     </div>
-</div>
-</body>
-<script src="./js/slideshow.js"></script>
-<script src="./js/navload.js"></script>
-<script>
-    slideInit(SLIDES.F1);
+  </body>
+  <script src="./js/slideshow.js"></script>
+  <script src="./js/navload.js"></script>
+  <script>
+    slideInit(SLIDES.NAS);
     document.getElementById("slideback").addEventListener("click", function () {
-        backSlide(SLIDES.F1);
-    })
-    document.getElementById("slideforward").addEventListener("click", function () {
-        forwardSlide(SLIDES.F1);
-    })
-</script>
+      backSlide(SLIDES.NAS);
+    });
+    document
+      .getElementById("slideforward")
+      .addEventListener("click", function () {
+        forwardSlide(SLIDES.NAS);
+      });
+  </script>
 </html>
